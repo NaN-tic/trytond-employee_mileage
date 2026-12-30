@@ -161,3 +161,15 @@ msgstr "Kilometraje"
 msgctxt "view:employee.mileage:"
 msgid "1"
 msgstr "1"
+
+msgctxt "model:account.configuration.mileage,string:"
+msgid "Account Configuration Mileage"
+msgstr "Cuenta de kilometraje"
+
+msgctxt "model:employee.mileage,string:"
+msgid "Employee Mileage"
+msgstr "Kilometraje de los empleados"
+
+msgctxt "model:employee.mileage.period,string:"
+msgid "Employee Mileage Period"
+msgstr "Período de kilometraje de empleado"
